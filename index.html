@@ -1,132 +1,944 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Website</title>
 
-    <style>
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            margin: 0;
-            background: #f4f4f4;
-            color: #333;
-        }
+    <title>Maryna Veksler | Assistant Professor</title>
 
-        header {
-            background: #2c3e50;
-            color: white;
-            padding: 40px 20px;
-            text-align: center;
-        }
+    <meta name="description"
+          content="Maryna Veksler - Assistant Professor at Virginia Commonwealth University. Research in Trustworthy AI, Cybersecurity, Adversarial Machine Learning, and Digital Forensics.">
 
-        nav {
-            background: #34495e;
-            text-align: center;
-            padding: 12px;
-        }
+    <link rel="icon" href="images/favicon.ico">
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 20px;
-            font-weight: bold;
-        }
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
 
-        nav a:hover {
-            text-decoration: underline;
-        }
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-        main {
-            max-width: 900px;
-            margin: 40px auto;
-            background: white;
-            padding: 30px;
-            border-radius: 8px;
-            box-shadow: 0 0 12px rgba(0,0,0,0.1);
-        }
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
 
-        h2 {
-            color: #2c3e50;
-        }
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-        footer {
-            margin-top: 40px;
-            padding: 20px;
-            text-align: center;
-            background: #2c3e50;
-            color: white;
-        }
-
-        .status {
-            margin-top: 25px;
-            padding: 15px;
-            background: #d4edda;
-            border-left: 6px solid #28a745;
-            font-weight: bold;
-        }
-
-        .button {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 12px 24px;
-            background: #0077cc;
-            color: white;
-            text-decoration: none;
-            border-radius: 5px;
-        }
-
-        .button:hover {
-            background: #005fa3;
-        }
-    </style>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
 
 </head>
 
 <body>
 
+
+<!-- ========================================================= -->
+<!-- HEADER -->
+<!-- ========================================================= -->
+
 <header>
-    <h1>Welcome to My Personal Website</h1>
-    <!-- <p>Hosted using GitHub Pages</p> -->
-</header>
 
-<nav>
-    <a href="#">Home</a>
-    <a href="#">Research</a>
-    <a href="#">Publications</a>
-    <a href="#">Teaching</a>
-    <a href="#">Contact</a>
-</nav>
+    <div class="navbar">
 
-<main>
+        <a href="#home" class="logo">
 
-    <h2>Deployment Test</h2>
+            Maryna Veksler, PhD
 
-    <p>
-        Congratulations! If you can see this page online, your GitHub Pages
-        website has been deployed successfully.
-    </p>
+        </a>
 
-    <div class="status">
-        ✅ GitHub Pages Deployment Successful
+        <button class="menu-button" id="menuButton">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
     </div>
 
-    <h2>About Me</h2>
+
+    <!-- Slide Menu -->
+
+    <nav class="side-menu" id="sideMenu">
+
+        <a href="#home">Home</a>
+
+        <a href="#research">Research</a>
+
+        <a href="#projects">Projects</a>
+
+        <a href="#publications">Publications</a>
+
+        <a href="#teaching">Teaching</a>
+
+        <a href="#awards">Awards</a>
+
+        <a href="#service">Service</a>
+
+        <hr>
+
+        <a href="docs/CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer">
+                <i class="fas fa-file-pdf"></i> Curriculum Vitae
+            </a>
+
+        <a href="https://scholar.google.com/citations?user=KgAevcgAAAAJ&hl=en&oi=ao" target="_blank">
+            <i class="fab fa-google-scholar"></i> Google Scholar
+        </a>
+
+        <a href="https://github.com/marynavek" target="_blank">
+            <i class="fab fa-github"></i> GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/maryna-veksler/" target="_blank">
+            <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+
+        <a href="https://orcid.org/0000-0002-9797-8667" target="_blank">
+            <i class="fab fa-orcid"></i> ORCID
+        </a>
+
+    </nav>
+
+</header>
+
+
+<!-- ========================================================= -->
+<!-- HERO -->
+<!-- ========================================================= -->
+
+<section id="home" class="hero">
+
+    <div class="hero-container">
+
+        <div class="hero-image">
+
+            <img src="images/profile.jpeg"
+                 alt="Maryna Veksler">
+
+        </div>
+
+        
+
+            <!-- <h2>Assistant Professor</h2> -->
+
+        
+
+        <div class="hero-description">
+            <p>
+                I am an Assistant Professor in the Department of Computer Science 
+            at Virginia Commonwealth University (VCU), specializing in AI-driven cybersecurity, trustowrthy AI, and drone security.
+            My research focuses on bridging theory and real-world deployment by developing secure, explainable, 
+            and ethically grounded AI systems for high-stakes security and forensic applications.
+            I received my PhD from Florida International University in 2025, where I worked with Dr. Kemal Akkaya and Dr. Selcuk Uluagac.
+
+        </p>
+
+            <p>
+                
+            </p>
+            
+            <div class="hero-text">
+
+       <!-- </div> -->
+
+        <p style="margin-top:20px;" class="hero-meta">
+            <a href="https://egr.vcu.edu/departments/computer-science/">Department of Computer Science</a><br>
+            <a href="https://egr.vcu.edu/">College of Engineering</a><br>
+            <a href="https://www.vcu.edu/">Virginia Commonwealth University</a>
+        </p>
+
+        <p class="hero-contact">
+            <!-- <strong>Office:</strong> Engineering Research Building, Room xxxx<br> -->
+            <strong>Email:</strong>
+            <a href="mailto:vekslerm@vcu.edu">vekslerm@vcu.edu</a>
+        </p>
+
+        </div>
+        </div>
+            
+       
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================================================= -->
+<!-- BIO -->
+<!-- ========================================================= -->
+
+<!-- <section id="bio">
+
+    <div class="section-title">
+
+        Biography
+
+    </div>
+
+    <div class="bio-content">
+
+        <p>
+
+            Replace this paragraph with your professional biography.
+
+        </p>
+
+        <p>
+
+            Mention your research interests,
+            current position,
+            previous institutions,
+            and long-term research vision.
+
+        </p>
+
+    </div>
+
+</section>
+ -->
+
+
+<!-- ========================================================= -->
+<!-- RESEARCH -->
+<!-- ========================================================= -->
+
+<section id="research">
+
+    <div class="section-title">
+
+        Research Interests
+
+    </div>
+
+    <div class="research-grid">
+
+        <div class="research-card">
+            Trustworthy Artificial Intelligence
+        </div>
+
+        <div class="research-card">
+            Adversarial Machine Learning
+        </div>
+
+        <div class="research-card">
+            AI Security
+        </div>
+
+        <div class="research-card">
+            Cyberphysical Systems Security
+        </div>
+
+        <div class="research-card">
+            Digital Forensics
+        </div>
+
+        <div class="research-card">
+            Explainable AI
+        </div>
+
+        
+
+        <!-- <div class="research-card">
+            Drone Security
+        </div> -->
+
+        <!-- <div class="research-card">
+            Foundation Models
+        </div> -->
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================================================= -->
+<!-- PROJECTS -->
+<!-- ========================================================= -->
+
+<!-- <section id="projects">
+
+    <div class="section-title">
+
+        Selected Research Projects
+
+    </div>
+
+    <div class="projects-grid">
+
+        Repeat
+
+        <article class="project-card">
+
+            <img src="images/project1.jpg">
+
+            <div class="project-content">
+
+                <h3>
+
+                    Project Title
+
+                </h3>
+
+                <p>
+
+                    One paragraph describing the project.
+
+                </p>
+
+                <div class="project-links">
+
+                    <a href="#">Paper</a>
+
+                    <a href="#">Code</a>
+
+                    <a href="#">Project</a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section> -->
+
+
+
+<!-- ========================================================= -->
+<!-- PUBLICATIONS -->
+<!-- ========================================================= -->
+
+<section id="publications">
+
+    <div class="section-title">
+
+        Publications
+
+    </div>
+
+    <!-- <div class="publication-controls">
+
+        <input type="text"
+               placeholder="Search publications...">
+
+    </div> -->
+
+    <div class="publication-year">
+
+        <h3>2026</h3>
+
+        <ul>
+
+            <li>
+
+                Asif, M., <u>Veksler, M.,</u> Aras, D., Akkaya, K., & Rahman, M. A.
+                <strong>SLEIGHT: Real-time Closed-Loop Attack Analytics Framework for Holistic Intrusion Detection Systems in Unmanned Aerial Vehicles.</strong>,
+                <em>Symposium on Vehicles Security and Privacy (VehicleSec) 2026</em>
+
+                <div class="paper-links">
+
+                    <!-- <a href="#">PDF</a> -->
+
+                    <a href="https://link.springer.com/chapter/10.1007/978-3-032-28946-9_8" target="_blank">DOI</a>
+
+                    <!-- <a href="#">Code</a>
+
+                    <a href="#">BibTeX</a> -->
+
+                </div>
+
+            </li>
+            
+            <li>
+
+                Paudel, M., <u>Veksler, M.,</u> & Akkaya, K.
+                <strong>Policy Externalization in 5G-PKI: Enabling Scalable and Quantum-Ready IoT.</strong>,
+                <em>International Workshop on Migration and Agility in Cryptographic Systems. Cham: Springer Nature Switzerland, 2026.</em>
+
+                <div class="paper-links">
+
+                    <!-- <a href="#">PDF</a> -->
+
+                    <a href="https://link.springer.com/chapter/10.1007/978-3-032-28946-9_8" target="_blank">DOI</a>
+
+                    <!-- <a href="#">Code</a>
+
+                    <a href="#">BibTeX</a> -->
+
+                </div>
+
+            </li>
+
+            <li>
+
+                <u>Veksler, M.,</u> & Akkaya, K.
+                <strong>Executive Summary: Digital Forensics AI: Towards a Framework for Practical Adoption.</strong>,
+                <em>Artificial Intelligence Driven Forensics. Cham: Springer Nature Switzerland, 2026. 197-199.</em>
+
+                <div class="paper-links">
+
+                    <!-- <a href="#">PDF</a> -->
+
+                    <a href="https://link.springer.com/chapter/10.1007/978-3-031-98036-7_11" target="_blank">DOI</a>
+
+                    <!-- <a href="#">Code</a>
+
+                    <a href="#">BibTeX</a> -->
+
+                </div>
+
+            </li>
+
+
+            <li>
+
+                <u>Veksler, M.,</u> Akkaya, K., & Uluagac, S.
+                <strong>Digital forensic AI you can explain: A case study on video source camera identification.</strong>,
+                <em>2026 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV).</em>
+
+                <div class="paper-links">
+
+                    <!-- <a href="#">PDF</a> -->
+
+                    <a href="https://ieeexplore.ieee.org/abstract/document/11492659" target="_blank">DOI</a>
+
+                    <!-- <a href="#">Code</a>
+
+                    <a href="#">BibTeX</a> -->
+
+                </div>
+
+            </li>
+
+            <li>
+
+                Paudel, M., <u>Veksler, M.,</u> & Akkaya, K.
+                <strong>Lightweight identity-based re-authentication for supporting post-quantum security in 5G.</strong>,
+                <em>Workshop on Security and Privacy of Next-Generation Networks (FutureG), NDSS Symposium. 2026</em>
+
+                <div class="paper-links">
+
+                    <!-- <a href="#">PDF</a> -->
+
+                    <a href="https://www.ndss-symposium.org/wp-content/uploads/futureg26-79.pdf" target="_blank">DOI</a>
+
+                    <!-- <a href="#">Code</a>
+
+                    <a href="#">BibTeX</a> -->
+
+                </div>
+
+            </li>
+
+
+        </ul>
+
+        <h3>2025</h3>
+
+        <ul>
+
+            <li>
+
+                <u>Veksler, M.,</u> Akkaya, K., & Uluagac, S.
+                <strong>Practitioner-driven framework for AI adoption in digital forensics.</strong>,
+                <em>Forensic Science International: Digital Investigation 55 (2025): 302030.</em>
+
+                <div class="paper-links">
+
+                    <!-- <a href="#">PDF</a> -->
+
+                    <a href="https://www.sciencedirect.com/science/article/pii/S2666281725001702?casa_token=Dt13E7s3uhsAAAAA:nGaObGYUoPGks_3VCJA5jhGCwqoz5s1DdwidZS_rymNi6G8PgS0lrZme1ehi-P9wWYgMDfJHFw" target="_blank">DOI</a>
+
+                    <!-- <a href="#">Code</a>
+
+                    <a href="#">BibTeX</a> -->
+
+                </div>
+
+            </li>
+
+            <li>
+
+                Bhattarai, A., Sahin, A., <u>Veksler, M.,</u> Kurt, A., Aras, D., Imery, C., & Akkaya, K.
+                <strong>Cryptocurrency forensics automation: a deep learning and NLP-based approach for mobile platforms.</strong>,
+                <em>Discover Computing 28.1 (2025): 123.</em>
+
+                <div class="paper-links">
+
+                    <!-- <a href="#">PDF</a> -->
+
+                    <a href="https://link.springer.com/article/10.1007/s10791-025-09595-1" target="_blank">DOI</a>
+
+                    <!-- <a href="#">Code</a>
+
+                    <a href="#">BibTeX</a> -->
+
+                </div>
+
+            </li>
+
+        </ul>
+
+        <h3>2024</h3>
+        <ul>
+            <li>
+
+                Hanna, Y., Pineda, D., <u>Veksler, M.,</u> Paudel, M., Akkaya, K., Anastasova, M., & Azarderakhsh, R.
+                <strong>Integrating post-quantum tls into the control plane of 5g networks.</strong>,
+                <em> 2024 IEEE International Performance, Computing, and Communications Conference (IPCCC). </em>
+
+                <div class="paper-links">
+
+                    <!-- <a href="#">PDF</a> -->
+
+                    <a href="https://par.nsf.gov/servlets/purl/10584192" target="_blank">DOI</a>
+
+                    <!-- <a href="#">Code</a>
+
+                    <a href="#">BibTeX</a> -->
+
+                </div>
+
+            </li>
+
+            <li>
+
+                <u>Veksler, M.,</u> Akkaya, K., & Uluagac, S. 
+                <strong>Catch me if you can: Covert information leakage from drones using mavlink protocol.</strong>,
+                <em>Proceedings of the 19th ACM Asia Conference on Computer and Communications Security. 2024.</em>
+
+                <div class="paper-links">
+
+                    <!-- <a href="#">PDF</a> -->
+
+                    <a href="https://dl.acm.org/doi/abs/10.1145/3634737.3637672" target="_blank">DOI</a>
+
+                    <!-- <a href="#">Code</a>
+
+                    <a href="#">BibTeX</a> -->
+
+                </div>
+
+            </li>
+
+            <li>
+
+                Uludag, M. K., <u>Veksler, M.,</u> Yilmaz, Y., & Akkaya, K. 
+                <strong>Deceptive skies: Leveraging gans for drone sensor data falsification.</strong>,
+                <em>Proceedings of the 39th ACM/SIGAPP Symposium on Applied Computing. 2024.</em>
+
+                <div class="paper-links">
+
+                    <!-- <a href="#">PDF</a> -->
+
+                    <a href="https://dl.acm.org/doi/abs/10.1145/3605098.3636059" target="_blank">DOI</a>
+
+                    <!-- <a href="#">Code</a>
+
+                    <a href="#">BibTeX</a> -->
+
+                </div>
+
+            </li>
+
+            <li>
+
+                <u>Veksler, M.,</u> Aygun, R. S., Akkaya, K., & Iyengar, S. S.
+                <strong>A Convolutional Neural Network Ensemble for Video Source Camera Forensics.</strong>,
+                <em>IEEE MultiMedia 31.2 (2024): 26-35.</em>
+
+                <div class="paper-links">
+
+                    <!-- <a href="#">PDF</a> -->
+
+                    <a href="https://ieeexplore.ieee.org/document/10459257" target="_blank">DOI</a>
+
+                    <!-- <a href="#">Code</a>
+
+                    <a href="#">BibTeX</a> -->
+
+                </div>
+
+            </li>
+
+            
+
+            
+        </ul>
+
+        <h3>2023</h3>
+        <ul>
+
+            <li>
+
+                <u>Veksler, M.,</u> & Akkaya, K.
+                <strong>Good or evil: generative adversarial networks in digital forensics.</strong>,
+                <em>Adversarial Multimedia Forensics. Cham: Springer Nature Switzerland, 2023. 55-91.</em>
+
+                <div class="paper-links">
+
+                    <!-- <a href="#">PDF</a> -->
+
+                    <a href="https://link.springer.com/chapter/10.1007/978-3-031-49803-9_3" target="_blank">DOI</a>
+
+                    <!-- <a href="#">Code</a>
+
+                    <a href="#">BibTeX</a> -->
+
+                </div>
+
+            </li>
+            
+        </ul>
+
+        <h3>2022</h3>
+        <ul>
+            <li>
+
+                <u>Veksler, M.,</u>  Rodríguez, D. L., Aris, A., Akkaya, K., & Uluagac, A. S. 
+                <strong>LoFin: LoRa-based UAV Fingerprinting Framework.</strong>,
+                <em> 2022 IEEE Military Communications Conference (MILCOM).</em>
+
+                <div class="paper-links">
+
+                    <!-- <a href="#">PDF</a> -->
+
+                    <a href="https://ieeexplore.ieee.org/abstract/document/10017584" target="_blank">DOI</a>
+
+                    <!-- <a href="#">Code</a>
+
+                    <a href="#">BibTeX</a> -->
+
+                </div>
+
+            </li>
+
+            <li>
+
+                Bhattarai, A., <u>Veksler, M.,</u> Sahin, H., Kurt, A., & Akkaya, K. 
+                <strong>Crypto wallet artifact detection on android devices using advanced machine learning techniques.</strong>,
+                <em>International Conference on Digital Forensics and Cyber Crime. Cham: Springer Nature Switzerland, 2022. </em>
+
+                <div class="paper-links">
+
+                    <!-- <a href="#">PDF</a> -->
+
+                    <a href="https://link.springer.com/chapter/10.1007/978-3-031-36574-4_7" target="_blank">DOI</a>
+
+                    <!-- <a href="#">Code</a>
+
+                    <a href="#">BibTeX</a> -->
+
+                </div>
+
+            </li>
+
+            <li>
+
+                <u>Veksler, M.,</u>  Caspard, C., & Akkaya, K.
+                <strong>mage-to-Image Translation Generative Adversarial Networks for Video Source Camera Falsification.</strong>,
+                <em>International Conference on Digital Forensics and Cyber Crime. Cham: Springer Nature Switzerland, 2022.</em>
+
+                <div class="paper-links">
+
+                    <!-- <a href="#">PDF</a> -->
+
+                    <a href="https://link.springer.com/chapter/10.1007/978-3-031-36574-4_1" target="_blank">DOI</a>
+
+                    <!-- <a href="#">Code</a>
+
+                    <a href="#">BibTeX</a> -->
+
+                </div>
+
+            </li>
+
+            <li>
+
+                <u>Veksler, M.,</u>  Aygun, R., Akkaya, K., & Iyengar, S.S.
+                <strong>Video origin camera identification using ensemble CNNs of positional patches.</strong>,
+                <em>2022 IEEE 5th International Conference on Multimedia Information Processing and Retrieval (MIPR).</em>
+
+                <div class="paper-links">
+
+                    <!-- <a href="#">PDF</a> -->
+
+                    <a href="https://ieeexplore.ieee.org/abstract/document/9874688" target="_blank">DOI</a>
+
+                    <!-- <a href="#">Code</a>
+
+                    <a href="#">BibTeX</a> -->
+
+                </div>
+
+            </li>
+
+
+        </ul>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================================================= -->
+<!-- TEACHING -->
+<!-- ========================================================= -->
+
+<section id="teaching">
+
+    <div class="section-title">
+
+        Teaching
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>Semester</th>
+
+                <th>Course</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr>
+
+                <td>Fall 2026</td>
+
+                <td>CMSC 255: Obj-Oriented Programming</td>
+
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+
+
+<!-- ========================================================= -->
+<!-- AWARDS -->
+<!-- ========================================================= -->
+
+<section id="awards">
+
+    <div class="section-title">
+        Awards & Honors
+    </div>
+
+    <div class="awards-list">
+
+        <div class="award-item">
+            <h3>
+                <strong>Best Paper Award</strong>, LANMAN 2026
+            </h3>
+
+            <p>
+                Best Paper Award at IEEE LANMAN 2026 Conference for "PQ-CKEM: Efficient Quantum-resistant Group
+Key Creation for Large-Scale LEO Satellite Networks".
+            </p>
+        </div>
+
+        <div class="award-item">
+            <h3>
+                <strong>Best Poster Award</strong>, FIU 2023
+            </h3>
+
+            <p>
+                Best Poster at the KFSCIS Research Symposium.
+            </p>
+        </div>
+
+        <div class="award-item">
+            <h3>
+                <strong>RSA Conference Security Scholar</strong>, RSAC 2023
+            </h3>
+
+            <p>
+                Selected for a selective educational and networking program.
+            </p>
+        </div>
+
+        <div class="award-item">
+            <h3>
+                <strong>Full Athletic Scholarhip</strong>, FIU 2015-2019
+            </h3>
+
+            <p>
+                Awarded a full athletic scholarship to compete as a Division I student-athlete on the FIU tennis team.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ========================================================= -->
+<!-- SERVICE -->
+<!-- ========================================================= -->
+
+<section id="service">
+
+    <div class="section-title">
+        Service
+    </div>
+
+
+    <h3>Program Committee</h3>
+    <ul>
+
+        <li> USENIX Security Symposium: 2026, 2027 </li>
+
+        <li>International Workshop on Secure, Accountable, and Verifiable
+Machine Learning (SAFE-ML): 2025, 2026</li>
+
+        <li>27th Information Security Conference (ISC): 2024</li>
+
+
+    </ul>
+
+</section>
+
+
+
+<!-- ========================================================= -->
+<!-- NEWS -->
+<!-- ========================================================= -->
+<!-- 
+<section id="news">
+
+    <div class="section-title">
+
+        News
+
+    </div>
+
+    <ul>
+
+        <li>July 2026 — Started as Assistant Professor at VCU.</li>
+
+        <li>June 2026 — NSF proposal submitted.</li>
+
+        <li>May 2026 — Paper accepted.</li>
+
+    </ul>
+
+</section> -->
+
+
+
+<!-- ========================================================= -->
+<!-- STUDENTS -->
+<!-- ========================================================= -->
+
+<section id="students">
+
+    <div class="section-title">
+
+        Prospective Students
+
+    </div>
 
     <p>
-        This is a placeholder homepage. Replace this content with your
-        biography, research interests, publications, and other information.
+
+        I am always interested in working with motivated
+        undergraduate,
+        Master's,
+        and Ph.D. students.
+
+        If your interests align with trustworthy AI,
+        cybersecurity,
+        and machine learning,
+        feel free to email me.
+
     </p>
 
-    <!-- <a class="button" href="https://github.com">
-        Visit GitHub
-    </a> -->
+</section>
 
-</main>
+
+
+<!-- ========================================================= -->
+<!-- CONTACT -->
+<!-- ========================================================= -->
 
 <footer>
-    © 2026 Your Name • Built with GitHub Pages
+
+    <div class="footer-content">
+
+        <h3>
+
+            Maryna Veksler
+
+        </h3>
+
+        <p>
+
+            Department of Computer Science<br>
+
+            College of Engineering<br>
+
+            Virginia Commonwealth University<br>
+
+            Richmond, Virginia
+
+        </p>
+
+        <p>
+
+            Email:
+            vekslerm@vcu.edu
+
+        </p>
+
+        <div class="footer-icons">
+
+            <a href="https://scholar.google.com/citations?user=KgAevcgAAAAJ&hl=en&oi=ao" target="_blank"><i class="fab fa-google-scholar"></i></a>
+
+            <a href="https://github.com/marynavek" target="_blank"><i class="fab fa-github"></i></a>
+
+            <a href="https://www.linkedin.com/in/maryna-veksler/" target="_blank"><i class="fab fa-linkedin"></i></a>
+
+            <a href="https://orcid.org/0000-0002-9797-8667" target="_blank"><i class="fab fa-orcid"></i></a>
+
+        </div>
+
+        <p class="copyright">
+
+            © 2026 Maryna Veksler
+
+        </p>
+
+    </div>
+
 </footer>
 
+
+
+<!-- ========================================================= -->
+<!-- JavaScript -->
+<!-- ========================================================= -->
+
+<script src="js/script.js"></script>
+
 </body>
+
 </html>
